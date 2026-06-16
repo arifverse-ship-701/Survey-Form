@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">Here we are examining some issues regarding family laws through survey.</p>
+
+    <form id="survey-form">
+
+      <fieldset>
+        <legend>Personal Info</legend>
+
+        <label id="name-label" for="name-input">First Name:</label>
+        <input type="text" name="name-input" id="name-input" placeholder="e.g, John" required /><br>
+
+        <label for="sname-input">Second Name:</label>
+        <input type="text" name="sname-input" id="sname-input" placeholder="e.g, Surname" required /><br>
+
+        <label id="email-label" for="email-input">E-mail:</label>
+        <input type="email" name="email-input" id="email-input" placeholder="e.g, abc@gmail.com" required /><br>
+
+        <label id="number-label" for="contact-input">Contact Number:</label>
+        <input type="tel" name="contact-input" id="contact-input" minlength="10" maxlength="10" placeholder="e.g, 9876543210" required /><br>
+
+        <label for="govt-email">Govt. Mail:</label>
+        <input type="email" name="govt-email" id="govt-email" placeholder="e.g, email linked to Adhaar" optional/><br>
+
+        <label for="adhaar-id">Aadhaar ID:</label>
+        <input type="tel" name="adhaar-id" id="adhaar-id" minlength="12" maxlength="12" placeholder="e.g, xxxxxxxxxxxx" required /><br>
+      </fieldset>
+
+      <fieldset>
+        <legend>Person's Reviews</legend>
+
+        <label for="dropdown">Select Topic:</label>
+        <select name="laws" id="dropdown">
+          <option value="traditional-laws">Traditional Laws</option>
+          <option value="family-oppression">Family Oppression</option>
+        </select><br>
+
+        <label>These laws good or bad?</label>
+        <input type="radio" name="laws-opinion" id="laws-yes" value="yes" /> Yes
+        <input type="radio" name="laws-opinion" id="laws-no" value="no" /> No<br>
+
+        <label>Need to change?</label>
+        <input type="radio" name="change-opinion" id="change-yes" value="yes" /> Yes
+        <input type="radio" name="change-opinion" id="change-no" value="no" /> No<br>
+
+        <label>Govt. need to make policies on them?</label>
+        <input type="radio" name="policy-opinion" id="policy-yes" value="yes" /> Yes
+        <input type="radio" name="policy-opinion" id="policy-no" value="no" /> No<br>
+
+        <input type="checkbox" id="man" name="erase-them" value="yes">
+        <label for="man">Erase them</label>
+
+        <input type="checkbox" id="pan" name="update-them" value="yes">
+        <label for="pan">Update them</label>
+
+        <input type="checkbox" id="lan" name="enhance-them" value="yes">
+        <label for="lan">Enhance them</label><br>
+
+        <label for="feedback">Leave your message here:</label><br>
+        <textarea id="feedback" name="feedback" rows="5" cols="40" placeholder="Type your thoughts..."></textarea><br>
+
+        <button type="submit" id="submit">Submit</button>
+      </fieldset>
+
+    </form>
+  </body>
+</html>
